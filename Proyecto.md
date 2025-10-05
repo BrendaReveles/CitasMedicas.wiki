@@ -99,3 +99,39 @@ flowchart TD
     LC --> M
     CC --> M
 
+****************************
+### Métodos destacados
+
+AuthService
+
+loginAdmin(username, password) : Usuario? → valida hash y rol ADMIN.
+
+CitaService
+
+crearCita(doctorId, pacienteId, fechaHora, notas)
+Valida: fecha futura, existencia de doctor/paciente y no traslape (bloques de 30 min).
+
+hayTraslape(doctorId, fechaHora) : boolean
+
+cancelar(citaId) : void → cambia estado a CANCELADA.
+
+Repos (ej. DoctorRepo/PacienteRepo/CitaRepo/UsuarioRepo)
+
+add(entity) agrega y persiste.
+
+all() devuelve colección en memoria.
+
+exists(id) / get(id) (donde aplique).
+
+findById(id) (en CitaRepo).
+
+Variables principales (modelo)
+
+Doctor: id, nombre, cedula, especialidad
+
+Paciente: id, nombre, telefono, correo
+
+Cita: id, doctorId, pacienteId, fechaHora, estado, notas
+
+Usuario: id, nombre, username, passwordHash, rol
+**********************
