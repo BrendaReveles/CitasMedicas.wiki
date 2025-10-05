@@ -25,9 +25,7 @@ Permite:
 
 ---
 
-## Contenido para **Guías** (copiar/pegar)
 
-```markdown
 # Guías
 
 Esta guía cubre: **instalación**, **ejecución**, y cómo crear un **FAT JAR** (ejecutable) desde el código del repositorio.
