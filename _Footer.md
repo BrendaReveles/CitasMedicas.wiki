@@ -19,3 +19,29 @@ Permite:
 ## Requisitos
 - Java **17+** (ideal JDK 21)
 - (Opcional) Maven o Gradle para empaquetar **FAT JAR**
+
+
+
+
+---
+
+## Contenido para **Guías** (copiar/pegar)
+
+```markdown
+# Guías
+
+Esta guía cubre: **instalación**, **ejecución**, y cómo crear un **FAT JAR** (ejecutable) desde el código del repositorio.
+
+---
+
+## 1) Instalación y configuración
+
+### Requisitos
+- Java **JDK 17+** (recomendado JDK 21)
+- Git
+
+### Clonar el repositorio
+```bash
+git clone https://github.com/<TU_USUARIO>/<TU_REPO>.git
+cd <TU_REPO>
+
