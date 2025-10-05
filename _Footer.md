@@ -40,6 +40,6 @@ Esta guía cubre: **instalación**, **ejecución**, y cómo crear un **FAT JAR**
 
 ### Clonar el repositorio
 ```bash
-git clone https://github.com/<TU_USUARIO>/<TU_REPO>.git
+git clone https://git@github.com:BrendaReveles/CitasMedicas.git
 cd <TU_REPO>
 
